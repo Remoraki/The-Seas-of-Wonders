@@ -1,0 +1,8 @@
+Done : 
+Rework le roi maudit (ne choisit plus qu'une personne par nuit)
+Rework chasseur de primes (il tue plus facilement)
+Retiré la loi du plus fort
+Rework cartographe (mécanique pertinente + trahison)
+Rework machiniste (plus imprévisible)
+Rework geolier (plus d'ivresse)
+Rework cannonier (pouvoir plus simple)

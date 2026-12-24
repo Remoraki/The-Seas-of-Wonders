@@ -90,8 +90,9 @@
     "image": "https://github.com/Remoraki/The-Seas-of-Wonders/blob/main/Images/cartographe.png?raw=true",
     "team": "townsfolk",
     "edition": "Gabou & Gagou",
-    "ability": "En début de partie, vous apprenez un chiffre, et un rôle se trouvant à cette distance de vous.",
-    "firstNightReminder": "Choisissez un chiffre. Vérifiez qu'il y a 2 personnes à cette distance du cartographe, puis montrez-lui le chiffre, ainsi que le rôle d'un des 2 joueurs.",
+    "ability": "Chaque nuit, gagnez un compteur d'exploration. Vous apprenez un rôle d'une personne située à autant de distance de vous que vous avez de compteurs. Si vous apprenez le rôle du démon, vous devenez d'alignement maléfique.",
+    "firstNightReminder": "Augmentez les compteurs d'exploration du Cartographe, puis indiquez-lui le rôle d'un joueur situé à autant de distance qu'il a de compteurs. Si vous lui indiquez le rôle du démon, le Cartographe devient maléfique.",
+    "otherNightReminder": "Augmentez les compteurs d'exploration du Cartographe, puis indiquez-lui le rôle d'un joueur situé à autant de distance qu'il a de compteurs. Si vous lui indiquez le rôle du démon, le Cartographe devient maléfique.",
     "reminders": [],
     "remindersGlobal": [],
     "setup": false,
@@ -136,7 +137,7 @@
     "image": "https://github.com/Remoraki/The-Seas-of-Wonders/blob/main/Images/cannonier.png?raw=true",
     "team": "townsfolk",
     "edition": "Gabou & Gagou",
-    "ability": " Une fois par partie, vous pouvez vous annoncer publiquement. S'il y a le démon parmi vos voisins, cette nuit, il ne se réveille pas et vous mourez. Sinon, s'il y a un joueur maléfique parmi vos voisins en vie, les deux sont éxécutables avec le maximum de voix.",
+    "ability": "Une fois par partie, vous pouvez vous annoncer publiquement. S'il y a un joueur maléfique et aucun démon parmi vos voisins en vie, ils meurent tous les deux, et le jour prend fin.",
     "reminders": [],
     "remindersGlobal": [],
     "setup": false,
@@ -180,7 +181,7 @@
     "image": "https://github.com/Remoraki/The-Seas-of-Wonders/blob/main/Images/chasseur.png?raw=true",
     "team": "townsfolk",
     "edition": "Gabou & Gagou",
-    "ability": "Chaque nuit*, si vous avez participé à l'éxécution d'un joueur durant la journée, apprenez un rôle parmi les votants.",
+    "ability": "Votre vote compte double. Chaque nuit*, si vous avez participé à l'éxécution d'un joueur durant la journée, apprenez un rôle parmi les votants.",
     "otherNightReminder": "Si le Chasseur de primes a voté lors d'une exécution aujourd'hui, montrez-lui le rôle de l'un des joueurs ayant voté.",
     "reminders": [
       "A voté"
@@ -252,9 +253,9 @@
     "image": "https://github.com/Remoraki/The-Seas-of-Wonders/blob/main/Images/machiniste.png?raw=true",
     "team": "outsider",
     "edition": "Gabou & Gagou",
-    "ability": "Il y a toujours un villageois en vie dont le vote n'est jamais comptabilisé.",
+    "ability": "Un vote artificiel est ajouté ou soustrait à chaque décompte des voix.",
     "reminders": [
-      "Aucun vote"
+      "Vote artificiel"
     ],
     "remindersGlobal": [],
     "setup": false,
@@ -267,7 +268,7 @@
     "image": "https://github.com/Remoraki/The-Seas-of-Wonders/blob/main/Images/duelliste.png?raw=true",
     "team": "outsider",
     "edition": "Gabou & Gagou",
-    "ability": "Si quelqu'un est éxécuté, vous pourriez mourir à sa place.",
+    "ability": "Vous ne pouvez pas mourir d'éxécution. Si quelqu'un est éxécuté, vous pourriez mourir à sa place.",
     "otherNightReminder": "Si le Duelliste n'a voté pour personne aujourd'hui, il meurt.",
     "reminders": [
       "A voté",
@@ -299,7 +300,13 @@
     "image": "https://github.com/Remoraki/The-Seas-of-Wonders/blob/main/Images/geolier.png?raw=true",
     "team": "outsider",
     "edition": "Gabou & Gagou",
-    "ability": "Le vote des joueurs ivres ou empoisonnés pourrait ne pas compter.",
+    "ability": "Chaque nuit, vous désignez un joueur différent de la nuit précédente. S'il est bon, il est ivre jusqu'au crépuscule. S'il est maléfique, vous êtes empoisonné pour le reste de la partie.",
+    "firstNightReminder": "Choisissez un joueur : s'il est bon, il devient ivre jusqu'au crépuscule. S'il est maléfique, vous êtes empoisonné pour le reste de la partie.",
+    "otherNightReminder": "Choisissez un joueur différent de la nuit précédente : s'il est bon, il devient ivre jusqu'au crépuscule. S'il est maléfique, vous êtes empoisonné pour le reste de la partie.",
+    "reminders": [
+      "Ivre",
+      "Empoisonné"
+    ],
     "remindersGlobal": [],
     "setup": false
   },
@@ -412,9 +419,9 @@
     "image": "https://github.com/Remoraki/The-Seas-of-Wonders/blob/main/Images/roi.png?raw=true",
     "team": "demon",
     "edition": "Gabou & Gagou",
-    "ability": "Chaque nuit*, vous désignez un joueur à tuer, puis, un joueur à maudire. Si le joueur maudit meurt d'éxécution au prochain vote, il devient de votre alignement. Si un joueur a déjà été converti, vous ne pouvez plus maudire.",
+    "ability": "Chaque nuit, vous désignez un joueur à maudire. Si le joueur maudit meurt d'éxécution au prochain vote, il devient de votre alignement, et le joueur à l'origine du vote meurt. Sinon, le joueur maudit meurt à votre tour lors de la nuit suivante.",
     "firstNightReminder": "Montrez au Roi Maudit les sbires en jeu, puis 3 rôles bons qui ne sont pas en jeu (bluffs).",
-    "otherNightReminder": "Le Roi Maudit désigne un joueur : ce joueur meurt. Puis il désigne un autre joueur : placez le marqueur Maudit. Si ce joueur meurt d'éxécution au prochain vote, il devient maléfique.",
+    "otherNightReminder": "Si un joueur est devenu maléfique à l'issue d'une malédiction pendant le jour, le joueur à l'origine de la nomination meurt. Le Roi Maudit désigne un joueur : ce joueur devient maudit. Au prochain vote, si un autre joueur nomine le joueur maudit et que celui ci meurt, le joueur maudit devient maléfique.",
     "reminders": [
       "Mort",
       "Surveillé"
@@ -447,14 +454,6 @@
     "team": "fabled",
     "edition": "Gabou & Gagou",
     "ability": "Le conteur ne compte pas les votes à haute voix, mais se contente d'annoncer si la cible est éxécutable."
-  },
-  {
-    "id": "sowsurvival",
-    "name": "La Loi du Plus Fort",
-    "image": "https://github.com/Remoraki/The-Seas-of-Wonders/blob/main/Images/jroger.png?raw=true",
-    "team": "fabled",
-    "edition": "Gabou & Gagou",
-    "ability": "Plusieurs joueurs peuvent être éxécutables simultanément. En cas d'égalité, tous les joueurs concernés sont éxécutables."
   },
   "bootlegger"
 ]
